@@ -1,28 +1,37 @@
 ## Introduction 
 
 
-PeptideShaker Online application has been designed to be served to the frontend from a remote backend based on a Servlet container, whilst main calculations are also done in the backend usPeptideShaker Onlineing a Galaxy server (see more details below).
+PeptideShaker Online application has been designed to be served to the frontend from a remote backend based on a Servlet container, whilst main calculations are also done in the backend using a Galaxy instance (see more details below).
 
-In this way, user interface is completely detached from the internal data management, and this may be done using very different architectures adapting to every lab necessities.
+In this way, user interface is completely detached from the internal data management, and it may be managed using different architectures adapting to every lab necessities.
 
 ----
 
 ## Backend architecture
  
+
+
 [[/images/backend_infrastructure.png|Backend architecture]]
 
-<!-- 
-![Backend Architecture](https://raw.githubusercontent.com/barsnes-group/peptide-shaker-online/master/Wiki/backend_infrastructure.png)
--->
 
 ----
 
 ### Servlet container
 
 
-PeptideShaker Online is a Java web application based on the [Vaadin framework](https://vaadin.com/) version 7.7. It uses internally Java Servlet version 3.0, so, in order to be run, it requires a Servlet container compatible with Java Servlets 3.0.
+PeptideShaker Online is a Java web application based on the [Vaadin framework](https://vaadin.com/) version 7.7. It internally uses Java Servlet version 3.0, so, in order to be run, it requires a Servlet container compatible with Java Servlets 3.0.
 
 Specifically, PeptideShaker Online has been tested using [Apache Tomcat](https://tomcat.apache.org/) 8.0 and 9.0, although it should work with other Servlet containers which meet Servlet 3.0 specifications.
+
+Apache foundation provides a guide with all different tomcat versions and their specifications in order to better clarify this point:
+
+[Apache Tomcat versions](https://tomcat.apache.org/whichversion.html)
+
+
+Have in mind that, depending on your OS, you must download different versions of Apache Tomcat.
+You must notice that some Linux distributions provides precompiled, fully supported Tomcat packages ready to be installed: as far as they meet PeptideShaker Online requirements, they should be preferred over any other ones.
+
+
 
 ----
 
