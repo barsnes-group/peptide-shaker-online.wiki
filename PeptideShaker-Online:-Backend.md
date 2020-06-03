@@ -1,5 +1,3 @@
-#PeptideShaker Online: Backend
-
 ## Introduction 
 
 
@@ -7,17 +5,17 @@ PeptideShaker Online application has been designed to be served to the frontend 
 
 In this way, user interface is completely detached from the internal data management, and this may be done using very different architectures adapting to every lab necessities.
 
-
+----
 
 ## Backend architecture
  
+[[/images/barsnes-group/peptide-shaker-online/backend_infrastructure.png|ALT TEXT]]
 
+<!-- 
 ![Backend Architecture](https://raw.githubusercontent.com/barsnes-group/peptide-shaker-online/master/Wiki/backend_infrastructure.png)
+-->
 
-
-
-
-
+----
 
 ### Servlet container
 
@@ -26,6 +24,7 @@ PeptideShaker Online is a Java web application based on the [Vaadin framework](h
 
 Specifically, PeptideShaker Online has been tested using [Apache Tomcat](https://tomcat.apache.org/) 8.0 and 9.0, although it should work with other Servlet containers which meet Servlet 3.0 specifications.
 
+----
 
 ### Galaxy instance
 
@@ -36,6 +35,7 @@ As their developers claim in the main [Galaxy web portal](https://galaxyproject.
 Galaxy's main contribution has been to stablish a common framework in which different applications (called "Galaxy tools" in Galaxy context, they may be written in different programming languages, with different dependencies and requirements) can work together transparently to the user. 
 
 PeptideShaker Online use this hability coordinating different Galaxy tools in order to process complex user's data giving the results back to the frontend in order to be shown to the user in the best possible way independently of Galaxy's own interface.
+
 
 #### Galaxy basic configuration
 
@@ -73,7 +73,7 @@ The procedure to install them, searching for their tool names (listed previously
 
 [Get Galaxy Tools](https://galaxyproject.org/admin/tools/add-tool-from-toolshed-tutorial/)
 
-
+----
 
 ### Galaxy environment - optional steps
 
