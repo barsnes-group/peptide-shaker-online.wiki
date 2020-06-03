@@ -9,7 +9,7 @@ In this way, user interface is completely detached from the internal data manage
 
 ## Backend architecture
  
-[[/images/barsnes-group/peptide-shaker-online/backend_infrastructure.png|ALT TEXT]]
+[[/images/backend_infrastructure.png|Backend architecture]]
 
 <!-- 
 ![Backend Architecture](https://raw.githubusercontent.com/barsnes-group/peptide-shaker-online/master/Wiki/backend_infrastructure.png)
