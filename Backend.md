@@ -1,0 +1,102 @@
+#PeptideShaker Online: Backend
+
+## Introduction 
+
+
+PeptideShaker Online application has been designed to be served to the frontend from a remote backend based on a Servlet container, whilst main calculations are also done in the backend usPeptideShaker Onlineing a Galaxy server (see more details below).
+
+In this way, user interface is completely detached from the internal data management, and this may be done using very different architectures adapting to every lab necessities.
+
+
+
+## Backend architecture
+ 
+
+![Backend Architecture](https://raw.githubusercontent.com/barsnes-group/peptide-shaker-online/master/Wiki/backend_infrastructure.png)
+
+
+
+
+
+
+### Servlet container
+
+
+PeptideShaker Online is a Java web application based on the [Vaadin framework](https://vaadin.com/) version 7.7. It uses internally Java Servlet version 3.0, so, in order to be run, it requires a Servlet container compatible with Java Servlets 3.0.
+
+Specifically, PeptideShaker Online has been tested using [Apache Tomcat](https://tomcat.apache.org/) 8.0 and 9.0, although it should work with other Servlet containers which meet Servlet 3.0 specifications.
+
+
+### Galaxy instance
+
+As their developers claim in the main [Galaxy web portal](https://galaxyproject.org/admin/get-galaxy/):
+
+> Galaxy is an open source, web-based platform for data intensive biomedical research.
+
+Galaxy's main contribution has been to stablish a common framework in which different applications (called "Galaxy tools" in Galaxy context, they may be written in different programming languages, with different dependencies and requirements) can work together transparently to the user. 
+
+PeptideShaker Online use this hability coordinating different Galaxy tools in order to process complex user's data giving the results back to the frontend in order to be shown to the user in the best possible way independently of Galaxy's own interface.
+
+#### Galaxy basic configuration
+
+In order to process the user's data we need to 
+
+1. have a properly configured and running Galaxy instance.
+2. install the Galaxy tools required by PeptideShaker Online.
+
+
+##### Installing Galaxy
+
+The Galaxy team has created a great step-by-step guide to install and configure a Galaxy instance into a local server:
+
+[Get Galaxy](https://galaxyproject.org/admin/get-galaxy/)
+
+Although the procedure recommends to install the last Galaxy version, all tools required by PeptideShaker Online are able to work on any Galaxy version **19.05** or higher.
+
+So, if you already have such a Galaxy instance running, you can safely reuse it to execute the entire PeptideShaker Online workflow.
+
+
+
+##### Installing the required Galaxy tools
+
+PeptideShaker Online requires a set of Galaxy tools installed into the Galaxy instance in order to execute its calculations. These tools are:
+
+* ThermoRawFileConverter
+* SearchGUI
+* PeptideShaker
+* moFF
+* convert_characters
+
+All of them are publicly available in the [Galaxy Tool Shed](https://galaxyproject.org/toolshed/). The recommended versions to be used are always the lastest available.
+
+The procedure to install them, searching for their tool names (listed previously) in the main Galaxy Tool Shed, is fully described in the official Galaxy documentation here:
+
+[Get Galaxy Tools](https://galaxyproject.org/admin/tools/add-tool-from-toolshed-tutorial/)
+
+
+
+### Galaxy environment - optional steps
+
+By default, Galaxy tools use just one local core to be executed. PeptideShaker Online-related tools may take advantage of multiple CPUs (and some other features) but, in order to be used, it is required to do some extra configuration steps.
+
+The procedure mostly depends on your backend architecture, so it is recommendable to follow the official documentation carefully in order to choose the configuration that fits best.
+
+* Main document about job configuration:
+[Jobs configuration](https://docs.galaxyproject.org/en/latest/admin/jobs.html)
+
+* Details about number of cores used:
+[Galaxy slots](https://galaxyproject.org/admin/config/galaxy_slots/)
+
+* Cluster configurations:
+[Cluster configuration](https://docs.galaxyproject.org/en/latest/admin/cluster.html)
+
+It must be highlighted that PeptideShaker Online-related Galaxy tools names must be used (listed above) when doing reference to PeptideShaker Online-related processes.
+
+
+
+
+
+
+
+
+ 
