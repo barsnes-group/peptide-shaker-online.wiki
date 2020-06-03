@@ -30,20 +30,18 @@ On the other side, Apache foundation provides a guide with all different tomcat 
 
 [Apache Tomcat versions](https://tomcat.apache.org/whichversion.html)
 
-However, last available Apache Tomcat versions are always recommended.
+However, [last available](https://tomcat.apache.org/download-90.cgi) Apache Tomcat (stable) versions are always recommended.
 
-You must notice that, depending on your OS (ie: Microsoft Windows, or Linux/MacOs), you must follow different steps and download different packages of Apache Tomcat, and many Linux distributions provide precompiled, fully supported Tomcat binaries ready to be installed: as far as they meet PeptideShaker Online requirements, they should be preferred over any other sources.
-
+You must notice that, [depending on your OS](https://tomcat.apache.org/tomcat-9.0-doc/setup.html) (ie: Microsoft Windows, or Linux/MacOs), you must follow different steps and download different packages of Apache Tomcat, and many Linux distributions provide precompiled, fully supported Tomcat binaries ready to be installed: as far as they meet PeptideShaker Online requirements, they should be preferred over any other sources.
 
 ----
 
 ### DataBase
 
 
-PeptideShaker Online requires a [MySQL](https://www.mysql.com/) or [MariaDB](https://mariadb.org/) (its open source counterpart) database in order to run. Using last versions available of them both is always recommendable (MySQL 8 and MariaDB 10), although MySQL 5.7 and MariaDB 5.5 have been successfully tested too.
+PeptideShaker Online requires a [MySQL](https://www.mysql.com/) or [MariaDB](https://mariadb.org/) (its open source counterpart) database in order to run. Using last available versions of them both (MySQL 8 and MariaDB 10) is always recommendable, although MySQL 5.7 and MariaDB 5.5 have been successfully tested too.
 
-
-As it happened in Tomcat, depending on your OS (ie: [Microsoft Windows](https://dev.mysql.com/doc/refman/8.0/en/windows-installation.html), or [Linux](https://dev.mysql.com/doc/refman/8.0/en/binary-installation.html)/[MacOs](https://dev.mysql.com/doc/mysql-osx-excerpt/8.0/en/osx-installation.html) ), you must follow different steps and download different packages, and many Linux distributions provide precompiled, fully supported [binaries](https://dev.mysql.com/doc/refman/8.0/en/linux-installation.html) ready to be installed. So, as far as they meet PeptideShaker Online requirements, they should be preferred over any other sources.
+As it happens with Tomcat, depending on your OS (ie: [Microsoft Windows](https://dev.mysql.com/doc/refman/8.0/en/windows-installation.html), or [Linux](https://dev.mysql.com/doc/refman/8.0/en/binary-installation.html)/[MacOs](https://dev.mysql.com/doc/mysql-osx-excerpt/8.0/en/osx-installation.html) ), you must follow different steps and download different packages, and many Linux distributions provide precompiled, fully supported [binaries](https://dev.mysql.com/doc/refman/8.0/en/linux-installation.html) ready to be installed. So, as far as they meet PeptideShaker Online requirements, they should be preferred over any other sources.
 
 
 ----
