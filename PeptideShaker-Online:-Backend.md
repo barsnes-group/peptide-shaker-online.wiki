@@ -1,31 +1,32 @@
 ## Introduction 
 
 
-PeptideShaker Online application has been designed to be served to the frontend from a remote backend based on a Servlet container, whilst main calculations are also done in the backend using a Galaxy instance (see more details below).
+PeptideShaker Online application has been designed to be served to the frontend from a remote backend running a Servlet container, whilst main calculations may also be done separately in the same or another different server running a Galaxy instance (see more details below).
 
-In this way, user interface is completely detached from the internal data management, and it may be managed using different architectures adapting to every lab necessities.
+In this way, user interface is completely detached from the internal data management, and it may be structured using different architectures which adapt to every lab necessities.
 
 ----
 
-## Backend architecture
+### Backend architecture
  
-
 
 [[/images/backend_infrastructure.png|Backend architecture]]
 
 
 ----
 
-### Servlet container
+### Java & Servlet container
 
 
-PeptideShaker Online is a Java web application based on the [Vaadin framework](https://vaadin.com/) version 7.7. It internally uses Java Servlet version 3.0, so, in order to run, it requires a Java Runtime Environment properly configured and a Servlet container compatible with Java Servlets 3.0.
+PeptideShaker Online is a Java web application based on the [Vaadin framework](https://vaadin.com/) version 7.7. It internally uses Java Servlet version 3.0, so, in order to run, it requires a [Java Runtime Environment](https://en.wikipedia.org/wiki/Java_virtual_machine) properly configured and a [Servlet container](https://en.wikipedia.org/wiki/Web_container) compatible with Java Servlets 3.0 specification.
 
-Specifically, PeptideShaker Online backend has been tested using JRE 8.0 and [Apache Tomcat](https://tomcat.apache.org/) 8.0 and 9.0, although it will work with more recent JRE and other Servlet containers which meet Servlet 3.0 specifications.
+Specifically, PeptideShaker Online backend has been tested using JRE 8 and [Apache Tomcat](https://tomcat.apache.org/) 8.0 and 9.0, although it will work with more recent JRE (or, of course, JDK) and other Servlet containers which meet Servlet 3.0 specifications.
 
-Java Runtime Environments may be downloaded from Oracle 
+Java Runtime Environments may be downloaded and installed from [Oracle](https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html) or from the open source project
+[OpenJDK](https://openjdk.java.net/install/).
 
-Apache foundation provides a guide with all different tomcat versions and their specifications in order to better clarify this point:
+
+On the other side, Apache foundation provides a guide with all different tomcat versions and their specifications in order to better clarify this point:
 
 [Apache Tomcat versions](https://tomcat.apache.org/whichversion.html)
 
@@ -33,7 +34,6 @@ However, last available Apache Tomcat versions are always recommended.
 
 You must notice that, depending on your OS (ie: Microsoft Windows, or Linux/MacOs), you must follow different steps and download different packages of Apache Tomcat, and many Linux distributions provide precompiled, fully supported Tomcat binaries ready to be installed: as far as they meet PeptideShaker Online requirements, they should be preferred over any other sources.
 
-PERMISSIONS
 
 ----
 
@@ -46,7 +46,6 @@ PeptideShaker Online requires a [MySQL](https://www.mysql.com/) or [MariaDB](htt
 As it happened in Tomcat, depending on your OS (ie: [Microsoft Windows](https://dev.mysql.com/doc/refman/8.0/en/windows-installation.html), or [Linux](https://dev.mysql.com/doc/refman/8.0/en/binary-installation.html)/[MacOs](https://dev.mysql.com/doc/mysql-osx-excerpt/8.0/en/osx-installation.html) ), you must follow different steps and download different packages, and many Linux distributions provide precompiled, fully supported [binaries](https://dev.mysql.com/doc/refman/8.0/en/linux-installation.html) ready to be installed. So, as far as they meet PeptideShaker Online requirements, they should be preferred over any other sources.
 
 
-
 ----
 
 ### Galaxy instance
@@ -55,9 +54,9 @@ As their developers claim in the main [Galaxy web portal](https://galaxyproject.
 
 > Galaxy is an open source, web-based platform for data intensive biomedical research.
 
-Galaxy's main contribution has been to stablish a common framework in which different applications (called "Galaxy tools" in Galaxy context, they may be written in different programming languages, with different dependencies and requirements) can work together transparently to the user. 
+Galaxy's main contribution has been to establish a common framework in which different applications (called "Galaxy tools" in Galaxy context, they may be written in different programming languages, with different dependencies and requirements) can work together transparently to the user. 
 
-PeptideShaker Online use this hability coordinating different Galaxy tools in order to process complex user's data giving the results back to the frontend in order to be shown to the user in the best possible way independently of Galaxy's own interface.
+PeptideShaker Online use this ability coordinating different Galaxy tools in order to process complex user's data giving the results back to the frontend in order to be shown to the user in the best possible way independently of Galaxy's own interface.
 
 
 #### Galaxy basic configuration
@@ -114,12 +113,3 @@ The procedure mostly depends on your backend architecture, so it is recommendabl
 [Cluster configuration](https://docs.galaxyproject.org/en/latest/admin/cluster.html)
 
 It must be highlighted that PeptideShaker Online-related Galaxy tools names must be used (listed above) when doing reference to PeptideShaker Online-related processes.
-
-
-
-
-
-
-
-
- 
