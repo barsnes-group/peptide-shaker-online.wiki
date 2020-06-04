@@ -75,6 +75,7 @@ Although the procedure recommends to install the last Galaxy version, all tools 
 
 So, if you already have such a Galaxy instance running, you can safely reuse it to execute the entire PeptideShaker Online workflow.
 
+DATABASE-GALAXY?
 
 
 ##### Installing the required Galaxy tools
