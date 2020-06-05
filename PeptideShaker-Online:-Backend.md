@@ -20,9 +20,10 @@ In this way, user interface is completely detached from the internal data manage
 
 PeptideShaker Online is a Java web application based on the [Vaadin framework](https://vaadin.com/) version 7.7. It internally uses Java Servlet version 3.0, so, in order to run, it requires a [Java Runtime Environment](https://en.wikipedia.org/wiki/Java_virtual_machine) properly configured and a [Servlet container](https://en.wikipedia.org/wiki/Web_container) compatible with Java Servlets 3.0 specification.
 
-Specifically, PeptideShaker Online backend has been tested using JRE 8 and [Apache Tomcat](https://tomcat.apache.org/) 8.0 and 9.0, although it will work with more recent JRE (or, of course, JDK) and other Servlet containers which meet Servlet 3.0 specifications.
+Specifically, PeptideShaker Online backend has been tested using JRE 8 and [Apache Tomcat](https://tomcat.apache.org/) 8.0 and 9.0, although it will work with more recent JRE and other Servlet containers which meet Servlet 3.0 specifications. 
+Please note that, as Apache Tomcat requires a Java SE Development Kit (JDK), which also includes the JRE, it is easier to just install JDK 8 or higher in order to satisfy Apache Tomcat and PeptideShaker Online Java requirements. 
 
-Java Runtime Environments may be downloaded and installed from [Oracle](https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html) or from the open source project
+JREs and JDKs may be downloaded and installed from [Oracle](https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html) or from the open source project
 [OpenJDK](https://openjdk.java.net/install/), and many Linux distributions include precompiled packages ready to be downloaded and installed (these last ones are usually the easiest to install).
 
 
