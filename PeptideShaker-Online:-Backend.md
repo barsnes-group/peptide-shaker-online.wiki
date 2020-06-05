@@ -23,7 +23,7 @@ PeptideShaker Online is a Java web application based on the [Vaadin framework](h
 Specifically, PeptideShaker Online backend has been tested using JRE 8 and [Apache Tomcat](https://tomcat.apache.org/) 8.0 and 9.0, although it will work with more recent JRE (or, of course, JDK) and other Servlet containers which meet Servlet 3.0 specifications.
 
 Java Runtime Environments may be downloaded and installed from [Oracle](https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html) or from the open source project
-[OpenJDK](https://openjdk.java.net/install/).
+[OpenJDK](https://openjdk.java.net/install/), and many Linux distributions include precompiled packages ready to be downloaded and installed (these last ones are usually the easiest to install).
 
 
 On the other side, Apache foundation provides a guide with all different tomcat versions and their specifications in order to better clarify this point:
