@@ -138,9 +138,9 @@ After saving this change, you have to restart Tomcat in order to enable it.
 
 2. Galaxy user key
 
-Although you could manually execute tasks on Galaxy anonymously using its own interface, you need a Galaxy user to have your own Galaxy history and be able to manage it and execute tasks associated to your user remotely. 
+Although PeptideShaker Online allows you to execute tasks anonymously, your data would be shared and mixed with any other person using the application. So, apart from testing purposes, it is highly recommendable before running tasks to use a specific user in order to have your own data history and be able to manage it and execute tasks associated to your user only. 
 
-Once you have registered it, you will have to generate an API key for it. API keys allow to use your Galaxy user account programatically without sharing your private password to anyone. This can be done easily when logged with your user, accessing to your user preferences and clicking over "Manage API Key" - "Create a new Key".
+Once you have registered your user using Galaxy standard form, you will have to generate an API key for it. API keys allow to use your Galaxy user account programatically without sharing your private password to anyone. This can be done easily when logged with your user, accessing to your user preferences and clicking over "Manage API Key" - "Create a new Key".
 
 Please keep this key in a safe place and now access with your browser to your PeptideShaker Online website.
 Once the initial PeptideShaker Online page is shown, you will see that the bottom-right button is "Galaxy Login". After clicking on it you have to introduce the previously generated Api Key in the pop-up window, and once you click on "Login" button you will be returned to the initial PeptideShaker Online page logged with your Galaxy user ready to use all the functionalities.
