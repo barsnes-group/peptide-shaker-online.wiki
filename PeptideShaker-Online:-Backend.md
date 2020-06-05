@@ -128,13 +128,13 @@ In order to use your Galaxy instance, PeptideShaker Online needs some basic info
 1. Galaxy URL
 
 PeptideShaker Online application needs to know Galaxy's URL in order to connect to it.
-To fulfill this, you have to access to PeptideShaker Online application folder into your Tomcat server and look for the web.xml file into the WEB-INF folder. The path greatly depends on your OS although the last part should be similar to:
+To fulfill this, you have to access to PeptideShaker Online application folder into your Tomcat server and look for the **web.xml** file into the WEB-INF folder. 
+The path greatly depends on your OS although the last part should be similar to:
 
 `.../apache-tomcat-9/webapps/web-peptide-shaker-1.0/WEB-INF/web.xml`
 
-
-
-galaxyServerUrl
+Editing this file you have to look for the <context-param> element with <param-name> value **galaxyServerUrl** , and change the <param-value> value to your Galaxy URL.
+After saving this change, you have to restart Tomcat in order to enable it.
 
 2. Galaxy user key
 
@@ -142,5 +142,8 @@ Although you could manually execute tasks on Galaxy anonymously using its own in
 
 Once you have registered it, you will have to generate an API key for it. API keys allow to use your Galaxy user account programatically without sharing your private password to anyone. This can be done easily when logged with your user, accessing to your user preferences and clicking over "Manage API Key" - "Create a new Key".
 
-Please keep this key in a safe place.
+Please keep this key in a safe place and now access with your browser to your PeptideShaker Online website.
+Once the initial PeptideShaker Online page is shown, you will see that the bottom-right button is "Galaxy Login". After clicking on it you have to introduce the previously generated Api Key in the pop-up window, and once you click on "Login" button you will be returned to the initial PeptideShaker Online page logged with your Galaxy user ready to use all the functionalities.
+
+
 
