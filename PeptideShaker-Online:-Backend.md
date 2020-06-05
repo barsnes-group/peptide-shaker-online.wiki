@@ -67,6 +67,11 @@ In order to process the user's data we need to
 
 ##### Installing Galaxy
 
+Although Galaxy manages by itself its dependencies when being installed and most OS already include the most basic Galaxy dependencies, before trying to install Galaxy it is convenient to check that our server already has installed the following components:
+
+* python 3.6 or higher and its development packages (usually called python3-dev)
+* virtualenv
+
 The Galaxy team has created a great step-by-step guide to install and configure a Galaxy instance into a local server:
 
 [Get Galaxy](https://galaxyproject.org/admin/get-galaxy/)
@@ -74,6 +79,7 @@ The Galaxy team has created a great step-by-step guide to install and configure 
 Although the procedure recommends to install the last Galaxy version, all tools required by PeptideShaker Online are able to work on any Galaxy version **19.05** or higher.
 
 So, if you already have such a Galaxy instance running, you can safely reuse it to execute the entire PeptideShaker Online workflow.
+
 
 DATABASE-GALAXY?
 
