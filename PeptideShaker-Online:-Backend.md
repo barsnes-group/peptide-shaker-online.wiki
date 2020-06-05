@@ -125,10 +125,22 @@ It must be highlighted that PeptideShaker Online-related Galaxy tools names must
 
 In order to use your Galaxy instance, PeptideShaker Online needs some basic information of it.
 
-1. Galaxy user key
-Although you could execute tasks on Galaxy anonymously using its own interface, you need a Galaxy user to have your own Galaxy history and be able to manage it and execute tasks remotely. 
+1. Galaxy URL
 
-Once you have registered it, you will have to generate an API key for it. API keys allow to use your Galaxy user account programatically without sharing your private password to anyone. This can be done easily when logged with your user accessing to your user preferences and clicking over "Manage API Key", "Create a new Key".
+PeptideShaker Online application needs to know Galaxy's URL in order to connect to it.
+To fulfill this, you have to access to PeptideShaker Online application folder into your Tomcat server and look for the web.xml file into the WEB-INF folder. The path greatly depends on your OS although the last part should be similar to:
+
+`.../apache-tomcat-9/webapps/web-peptide-shaker-1.0/WEB-INF/web.xml`
+
+
+
+galaxyServerUrl
+
+2. Galaxy user key
+
+Although you could manually execute tasks on Galaxy anonymously using its own interface, you need a Galaxy user to have your own Galaxy history and be able to manage it and execute tasks associated to your user remotely. 
+
+Once you have registered it, you will have to generate an API key for it. API keys allow to use your Galaxy user account programatically without sharing your private password to anyone. This can be done easily when logged with your user, accessing to your user preferences and clicking over "Manage API Key" - "Create a new Key".
 
 Please keep this key in a safe place.
 
