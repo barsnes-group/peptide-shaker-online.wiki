@@ -7,7 +7,7 @@ In this way, user interface is completely detached from the internal data manage
 
 ----
 
-### Backend architecture
+## Backend architecture
  
 
 [[/images/backend_infrastructure.png|Backend architecture]]
@@ -15,7 +15,7 @@ In this way, user interface is completely detached from the internal data manage
 
 ----
 
-### Java & Servlet container
+## Java & Servlet container
 
 
 PeptideShaker Online is a Java web application based on the [Vaadin framework](https://vaadin.com/) version 7.7. It internally uses Java Servlet version 3.0, so, in order to run, it requires a [Java Runtime Environment](https://en.wikipedia.org/wiki/Java_virtual_machine) properly configured and a [Servlet container](https://en.wikipedia.org/wiki/Web_container) compatible with Java Servlets 3.0 specification.
@@ -37,7 +37,7 @@ You must notice that, [depending on your OS](https://tomcat.apache.org/tomcat-9.
 
 ----
 
-### DataBase
+## PeptideShaker Online DataBase
 
 
 PeptideShaker Online requires a [MySQL](https://www.mysql.com/) or [MariaDB](https://mariadb.org/) (its open source counterpart) database in order to run. Using last available versions of them both (MySQL 8 and MariaDB 10) is always recommendable, although MySQL 5.7 and MariaDB 5.5 have been successfully tested too.
@@ -47,7 +47,7 @@ As it happens with Tomcat, depending on your OS (ie: [Microsoft Windows](https:/
 
 ----
 
-### Galaxy instance
+## Galaxy instance
 
 As their developers claim in the main [Galaxy web portal](https://galaxyproject.org/admin/get-galaxy/):
 
@@ -58,7 +58,7 @@ Galaxy's main contribution has been to establish a common framework in which dif
 PeptideShaker Online use this ability coordinating different Galaxy tools in order to process complex user's data giving the results back to the frontend in order to be shown to the user in the best possible way independently of Galaxy's own interface.
 
 
-#### Galaxy basic configuration
+### Galaxy basic configuration
 
 In order to process the user's data we need to 
 
@@ -66,7 +66,7 @@ In order to process the user's data we need to
 2. install the Galaxy tools required by PeptideShaker Online.
 
 
-##### Installing Galaxy
+#### Installing Galaxy
 
 Although Galaxy manages by itself its dependencies when being installed and most OS already include the most basic Galaxy dependencies, before trying to install Galaxy it is convenient to check that our server already has installed the following components:
 
@@ -84,10 +84,7 @@ So, if you already have such a Galaxy instance running, you can safely reuse it 
 Please note that if your OS is later than 2019 and you experience any error related to python packages when running run.sh, it may be caused by some missing python2 package on your system. It would be then recommendable to install python2 and pip2 and trying again. Python2 is deprecated but some components may still use it.
 
 
-DATABASE-GALAXY?
-
-
-##### Installing the required Galaxy tools
+#### Installing the required Galaxy tools
 
 PeptideShaker Online requires a set of Galaxy tools installed into the Galaxy instance in order to execute its calculations. These tools are:
 
@@ -121,3 +118,17 @@ The procedure mostly depends on your backend architecture, so it is recommendabl
 [Cluster configuration](https://docs.galaxyproject.org/en/latest/admin/cluster.html)
 
 It must be highlighted that PeptideShaker Online-related Galaxy tools names must be used (listed above) when doing reference to PeptideShaker Online-related processes.
+
+----
+
+### Connecting PeptideShaker Online to Galaxy
+
+In order to use your Galaxy instance, PeptideShaker Online needs some basic information of it.
+
+1. Galaxy user key
+Although you could execute tasks on Galaxy anonymously using its own interface, you need a Galaxy user to have your own Galaxy history and be able to manage it and execute tasks remotely. 
+
+Once you have registered it, you will have to generate an API key for it. API keys allow to use your Galaxy user account programatically without sharing your private password to anyone. This can be done easily when logged with your user accessing to your user preferences and clicking over "Manage API Key", "Create a new Key".
+
+Please keep this key in a safe place.
+
