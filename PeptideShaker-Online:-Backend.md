@@ -81,6 +81,8 @@ Although the procedure recommends to install the last Galaxy version, all tools 
 
 So, if you already have such a Galaxy instance running, you can safely reuse it to execute the entire PeptideShaker Online workflow.
 
+Please note that if your OS is later than 2019 and you experience any error related to python packages when running run.sh, it may be caused by some missing python2 package on your system. It would be then recommendable to install python2 and pip2 and trying again. Python2 is deprecated but some components may still use it.
+
 
 DATABASE-GALAXY?
 
