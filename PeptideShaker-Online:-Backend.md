@@ -39,7 +39,21 @@ You must notice that, [depending on your OS](https://tomcat.apache.org/tomcat-9.
 Once Apache Tomcat is properly running on the target server, it is time to deploy PeptideShaker Online on it.
 It can be done manually by copying _web-peptide-shaker-1.0.war_ file to the _webapps_ folder of Tomcat. Depending on Tomcat configuration, it will automatically detect the war file and deploy it, or it may require to restart tomcat in order to deploy this file.
 
-This manual procedure is the most secure but it may be not practical. Tomcat provides an independent package called _tomcat-admin_ (or similar) which, when installed, provides a graphical manager application (easily accessible via the relative url _/manager_) which greatly facilitates remote uploading of new applications to tomcat. In order to use and secure it you have to edit the _tomcat-users.xml_ file, adding to it one user with _manager-gui_ and _admin-gui_ roles properly associated and enabled.
+This manual procedure is the most secure but it may be not practical. Tomcat provides an independent package called _tomcat-admin_ (or similar, depending on the OS and distribution) which, when installed, provides a graphical manager application (easily accessible via the relative url _/manager_) which greatly facilitates remote uploading of new applications to tomcat. In order to use and secure it you have to edit the _tomcat-users.xml_ file, adding to it one user with _manager-gui_ and _admin-gui_ roles properly associated and enabled.
+
+Emphasise that the graphical manager has a default limit of 50 mb for uploading WAR files. As PeptideShaker Online is bigger, it is necessary to increase that limit modifying the manager's web.xml file, located at
+
+`<tomcat-root-folder>/webapps/manager/WEB-INF/web.xml`
+
+Editing this file, you must look for the <multipart-config> element and change the value of its <max-file-size> and <max-request-size> subelements to a bigger size than PeptideShaker Online WAR file size:
+
+`<multipart-config>`
+      `<!-- 50MB max default -->`
+      `<max-file-size>52428800</max-file-size>`
+      `<max-request-size>52428800</max-request-size>`
+      `<file-size-threshold>0</file-size-threshold>`
+    `</multipart-config>
+`
 
 ----
 
@@ -114,7 +128,7 @@ The procedure to install them, searching for their tool names (listed previously
 
 Galaxy default listening port is 8080. If this port is already in use by another application into the same server (as it may happen if Galaxy is installed on the same server than tomcat, whose default port is 8080 as well), it is necessary to change the port used by the first application or by Galaxy itself.
 
-Changing Galaxy's default listening port requires to look for _galaxy.yml.sample_ file. It is located into <galaxy_root_folder>/config/galaxy.yml.sample . The recommended procedure is to keep a copy of _galaxy.yml.sample_ and just duplicate it in another file named _galaxy.yml_ that will be modified. 
+Changing Galaxy's default listening port requires to look for _galaxy.yml.sample_ file. It is located into <galaxy_root_folder>/config/galaxy.yml.sample . The recommended procedure is always to keep a copy of all _.sample_ files, so just duplicate _galaxy.yml.sample_ in another file named _galaxy.yml_ which will be modified. 
 Opening this last file, you will find something similar to
 
 `http: 127.0.0.1:8080`
@@ -122,11 +136,11 @@ Opening this last file, you will find something similar to
 into _uwsgi_ area. It is the correct place to introduce the port you are interested on.
 
 After saving the file with the modification, it is required to restart Galaxy in order to enable the changes.
-
+TODO: Look into 18 version
 
 #### Using full server resources
 
-By default, Galaxy tools use just one local core to be executed. PeptideShaker Online-related tools may take advantage of multiple CPUs (and some other features) but, in order to be used, it is required to do some extra configuration steps.
+By default, Galaxy tools use just one local core to be executed. PeptideShaker Online-related tools may take advantage of multiple CPUs (and many other features supported by Galaxy) but, in order to be used, it is required to do some extra configuration steps.
 
 The procedure mostly depends on your backend architecture, so it is recommendable to follow the official documentation carefully in order to choose the configuration that fits best.
 
