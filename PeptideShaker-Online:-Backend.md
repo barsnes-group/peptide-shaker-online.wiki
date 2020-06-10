@@ -45,15 +45,17 @@ Emphasise that the graphical manager has a default limit of 50 mb for uploading 
 
 `<tomcat-root-folder>/webapps/manager/WEB-INF/web.xml`
 
-Editing this file, you must look for the _<multipart-config>_ element and change the value of its _<max-file-size>_ and _<max-request-size>_ subelements to a bigger size than PeptideShaker Online WAR file size:
+Editing this file, you must look for the _multipart-config_ element and change the value of its _max-file-size_ and _max-request-size_ subelements to a bigger size than PeptideShaker Online WAR file size:
 
 `
+
 <multipart-config>
       <!-- 50MB max default -->
       <max-file-size>52428800</max-file-size>
       <max-request-size>52428800</max-request-size>
       <file-size-threshold>0</file-size-threshold>
     </multipart-config>
+
 `
 
 ----
