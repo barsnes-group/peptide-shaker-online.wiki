@@ -26,14 +26,20 @@ Please note that, as Apache Tomcat requires a Java SE Development Kit (JDK), whi
 JREs and JDKs may be downloaded and installed from [Oracle](https://www.oracle.com/java/technologies/javase/javase8-archive-downloads.html) or from the open source project
 [OpenJDK](https://openjdk.java.net/install/), and many Linux distributions include precompiled packages ready to be downloaded and installed (these last ones are usually the easiest to install).
 
+### Configuring Apache Tomcat
 
-On the other side, Apache foundation provides a guide with all different tomcat versions and their specifications in order to better clarify this point:
+Apache foundation provides a guide with all different tomcat versions and their specifications in order to better clarify this point:
 
 [Apache Tomcat versions](https://tomcat.apache.org/whichversion.html)
 
 However, [last available](https://tomcat.apache.org/download-90.cgi) Apache Tomcat (stable) versions are always recommended.
 
 You must notice that, [depending on your OS](https://tomcat.apache.org/tomcat-9.0-doc/setup.html) (ie: Microsoft Windows, or Linux/MacOs), you must follow different steps and download different packages of Apache Tomcat, and many Linux distributions provide precompiled, fully supported Tomcat binaries ready to be installed: as far as they meet PeptideShaker Online requirements, they should be preferred over any other sources.
+
+Once Apache Tomcat is properly running on the target server, it is time to deploy PeptideShaker Online on it.
+It can be done manually by copying _web-peptide-shaker-1.0.war_ file to the _webapps_ folder of Tomcat. Depending on Tomcat configuration, it will automatically detect the war file and deploy it, or it may require to restart tomcat in order to deploy this file.
+
+This manual procedure is the most secure but it may be not practical. Tomcat provides an independent package called _tomcat-admin_ (or similar) which, when installed, provides a graphical manager application (easily accessible via the relative url _/manager_) which greatly facilitates remote uploading of new applications to tomcat. In order to use and secure it you have to edit the _tomcat-users.xml_ file, adding to it one user with _manager-gui_ and _admin-gui_ roles properly associated and enabled.
 
 ----
 
