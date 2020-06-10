@@ -50,7 +50,6 @@ Editing this file, you must look for the _multipart-config_ element and change t
 `
 
 <multipart-config>
-      <!-- 50MB max default -->
       <max-file-size>52428800</max-file-size>
       <max-request-size>52428800</max-request-size>
       <file-size-threshold>0</file-size-threshold>
