@@ -28,7 +28,7 @@ JREs and JDKs may be downloaded and installed from [Oracle](https://www.oracle.c
 
 ### Configuring Apache Tomcat
 
-Apache foundation provides a guide with all different tomcat versions and their specifications in order to better clarify this point:
+Apache foundation provides a guide with all different tomcat versions and their specifications in order to better clarify Java required versions, Servlet supported specifications and others:
 
 [Apache Tomcat versions](https://tomcat.apache.org/whichversion.html)
 
@@ -109,6 +109,22 @@ The procedure to install them, searching for their tool names (listed previously
 ----
 
 ### Galaxy environment - optional steps
+
+#### Galaxy custom listening port
+
+Galaxy default listening port is 8080. If this port is already in use by another application into the same server (as it may happen if Galaxy is installed on the same server than tomcat, whose default port is 8080 as well), it is necessary to change the port used by the first application or by Galaxy itself.
+
+Changing Galaxy's default listening port requires to look for _galaxy.yml.sample_ file. It is located into <galaxy_root_folder>/config/galaxy.yml.sample . The recommended procedure is to keep a copy of _galaxy.yml.sample_ and just duplicate it in another file named _galaxy.yml_ that will be modified. 
+Opening this last file, you will find something similar to
+
+`http: 127.0.0.1:8080`
+
+into _uwsgi_ area. It is the correct place to introduce the port you are interested on.
+
+After saving the file with the modification, it is required to restart Galaxy in order to enable the changes.
+
+
+#### Using full server resources
 
 By default, Galaxy tools use just one local core to be executed. PeptideShaker Online-related tools may take advantage of multiple CPUs (and some other features) but, in order to be used, it is required to do some extra configuration steps.
 
