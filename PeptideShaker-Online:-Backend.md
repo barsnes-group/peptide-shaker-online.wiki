@@ -41,7 +41,7 @@ It can be done manually by copying PeptideShaker Online WAR file to Tomcat's _we
 
 This manual procedure is the most secure but it may be not practical. Tomcat provides an independent package called _tomcat-admin_ (or similar, depending on the OS and distribution) which, when installed, provides a graphical manager application (easily accessible via the relative url _/manager_) which greatly facilitates remote uploading of new applications to tomcat. In order to use and secure it you have to edit the _tomcat-users.xml_ file, adding to it one user with _manager-gui_ and _admin-gui_ roles properly associated and enabled.
 
-Note that the graphical manager has a default limit of 50 mb for uploading WAR files. As PeptideShaker Online is bigger, it is necessary to increase that limit modifying the manager's web.xml file, located at
+Note that the graphical manager has a default limit of 50mb for uploading WAR files. As PeptideShaker Online WAR file is bigger than 50mb, it is necessary to increase this limit modifying the manager's web.xml file, located at
 
 `<tomcat-root-folder>/webapps/manager/WEB-INF/web.xml`
 
