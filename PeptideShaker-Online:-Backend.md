@@ -108,6 +108,7 @@ PeptideShaker Online requires a set of Galaxy tools installed into the Galaxy in
 * moFF (officially _proteomics_moff_)
 * Convert delimiters to TAB (officialy _convert_characters_)
 
+TODO: REMEMBER TO STICK TO SPECIFIC VERSIONS WHEN THE FINAL WORKFLOW IS STABLISHED. DIFFERENT INSTALLED GALAXY TOOLS VERSIONS THAN EXPECTED BY THE WORKFLOW MAY CAUSE NOT TO WORK AT ALL.
 All of them are publicly available in the [Galaxy Tool Shed](https://galaxyproject.org/toolshed/). The recommended versions to be used are always the latest available.
 
 The procedure to install them, searching for their official Galaxy tool names (listed previously) in the main Galaxy Tool Shed, is fully described in the official Galaxy documentation here:
