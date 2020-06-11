@@ -102,15 +102,15 @@ Please note that if your OS is later than 2019 and you experience any error rela
 
 PeptideShaker Online requires a set of Galaxy tools installed into the Galaxy instance in order to execute its calculations. These tools are:
 
-* ThermoRawFileConverter
-* SearchGUI
-* PeptideShaker
-* moFF
-* convert_characters
+* Thermo Raw File Converter (official Galaxy tool name: _thermo_raw_file_converter_)
+* PeptideShaker (officially _peptideshaker_)
+* SearchGUI (included into PeptideShaker Galaxy tool package)
+* moFF (officially _proteomics_moff_)
+* Convert delimiters to TAB (officialy _convert_characters_)
 
-All of them are publicly available in the [Galaxy Tool Shed](https://galaxyproject.org/toolshed/). The recommended versions to be used are always the lastest available.
+All of them are publicly available in the [Galaxy Tool Shed](https://galaxyproject.org/toolshed/). The recommended versions to be used are always the latest available.
 
-The procedure to install them, searching for their tool names (listed previously) in the main Galaxy Tool Shed, is fully described in the official Galaxy documentation here:
+The procedure to install them, searching for their official Galaxy tool names (listed previously) in the main Galaxy Tool Shed, is fully described in the official Galaxy documentation here:
 
 [Get Galaxy Tools](https://galaxyproject.org/admin/tools/add-tool-from-toolshed-tutorial/)
 
