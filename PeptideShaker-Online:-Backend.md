@@ -1,7 +1,7 @@
 ## Introduction 
 
 
-PeptideShaker Online application has been designed to be served to the frontend from a remote backend running a Servlet container, whilst main calculations may also be done separately in the same or another different server running a Galaxy instance (see more details below).
+PeptideShaker Online is a web, backend-based application, which means that although its user interface is shown to the user via web browser, the vast majority of its operations are executed and served to the frontend from a remote backend (in this case, running a java Servlet container). Actually, heaviest calculations required to execute analysis and prepare the graphical components may also be done separately in the same or another different server running a Galaxy instance (see more details below).
 
 In this way, user interface is completely detached from the internal data management, and it may be structured using different architectures which adapt to every lab necessities.
 
@@ -121,7 +121,7 @@ The procedure to install them, searching for their official Galaxy tool names (l
 
 #### Galaxy custom listening port
 
-Galaxy default listening port is 8080. If this port is already in use by another application into the same server (as it may happen if Galaxy is installed on the same server than tomcat, whose default port is 8080 as well), it is necessary to change the port used by the first application or by Galaxy itself.
+Galaxy default listening port is 8080. If this port is already in use by another application into the same server (as it may happen if Galaxy is installed on the same server than tomcat, whose default listening port is 8080 too), it is necessary to change the port used by the first application or by Galaxy itself.
 
 Changing Galaxy's default listening port requires to look for _galaxy.yml.sample_ file. It is located into <galaxy_root_folder>/config/galaxy.yml.sample . The recommended procedure is always to keep a copy of all _.sample_ files, so just duplicate _galaxy.yml.sample_ in another file named _galaxy.yml_ which will be modified. 
 Opening this last file, you will find something similar to
@@ -137,7 +137,7 @@ TODO: LOOK INTO GALAXY 18 VERSION SPECIFIC DETAILS
 
 By default, Galaxy tools use just one local core to be executed. PeptideShaker Online-related tools may take advantage of multiple CPUs (and many other features supported by Galaxy) but, in order to be used, it is required to do some extra configuration steps.
 
-The procedure mostly depends on your backend architecture, so it is recommendable to follow the official documentation carefully in order to choose the configuration that fits best.
+The procedure mostly depends on your backend architecture, so it is recommendable to follow the official documentation carefully in order to choose the configuration that fits best to your necessities.
 
 * Main document about job configuration:
 [Jobs configuration](https://docs.galaxyproject.org/en/latest/admin/jobs.html)
@@ -159,8 +159,8 @@ In order to use your Galaxy instance, PeptideShaker Online needs some basic info
 1. Galaxy URL
 
 PeptideShaker Online application needs to know Galaxy's URL in order to connect to it.
-To fulfill this, you have to access to PeptideShaker Online application folder into your Tomcat server and look for the **web.xml** file into the WEB-INF folder. 
-The path greatly depends on your OS although the last part should be similar to:
+To fulfil this, it is necessary to access to PeptideShaker Online application folder into Tomcat server and look for the **web.xml** file into the WEB-INF folder. 
+The path greatly depends on each OS although the last part should be similar to:
 
 `.../apache-tomcat-9/webapps/web-peptide-shaker-1.0/WEB-INF/web.xml`
 
@@ -169,7 +169,7 @@ After saving this change, you have to restart Tomcat in order to enable it.
 
 2. Galaxy user key
 
-Although PeptideShaker Online allows you to execute tasks anonymously, your data would be shared and mixed with any other person using the application. So, apart from testing purposes, it is highly recommendable before running tasks to use a specific user in order to have your own data history and be able to manage it and execute tasks associated to your user only. 
+Although PeptideShaker Online allows you to execute tasks anonymously, your data would be shared and mixed with any other person using the application. So, apart from testing purposes, before running tasks it is highly recommendable to use a specific user in order to have your own data history and be able to manage it and execute tasks associated only to your user. 
 
 Once you have registered your user using the _register user form_ of your Galaxy GUI instance, you will have to generate an API key for it. API keys allow to use your Galaxy user account programatically without sharing your private password to anyone. This can be done easily when logged with your user, accessing to your user preferences and clicking over "Manage API Key" - "Create a new Key".
 
