@@ -106,10 +106,10 @@ In order to comprehensively manage the installed Galaxy instance it is necessary
 
 Now there is a new user available in the Galaxy instance, but it just has standard user privileges. In order to manage the instance it is necessary to register it as an admin user: 
 
-3. We have to do it into _galaxy.yml.sample_ file (it is located into <galaxy_root_folder>/config/galaxy.yml.sample), but the recommended procedure is always to keep a copy of all _.sample_ files, so just duplicate _galaxy.yml.sample_ in another file named _galaxy.yml_ which will be the modified one. 
-Opening this last file,  look for a key (probably commented, you will need to uncomment it) like:
+3. We would have to do it into _galaxy.yml.sample_ file (it is located into _<galaxy_root_folder>/config_ folder), but the recommended procedure is always to keep a copy of all _.sample_ files, so just duplicate _galaxy.yml.sample_ in another file named _galaxy.yml_ which will be the modified one. 
+Opening this last file,  look for a key (it is usually commented, so you will need to uncomment it) like:
 
-`admin_users: `
+`#admin_users: `
 
 and add there the email of your admin user.
 
@@ -125,7 +125,6 @@ PeptideShaker Online requires a set of Galaxy tools installed into the Galaxy in
 * moFF (officially _proteomics_moff_)
 * Convert delimiters to TAB (officialy _convert_characters_)
 
-TODO: REMEMBER TO STICK TO SPECIFIC VERSIONS WHEN THE FINAL WORKFLOW IS STABLISHED. DIFFERENT INSTALLED GALAXY TOOLS VERSIONS THAN EXPECTED BY THE WORKFLOW MAY CAUSE NOT TO WORK AT ALL.
 All of them are publicly available in the [Galaxy Tool Shed](https://galaxyproject.org/toolshed/). The recommended versions to be used are always the latest available.
 
 The procedure to install them, searching for their official Galaxy tool names (listed previously) in the main Galaxy Tool Shed, is fully described in the official Galaxy documentation here:
@@ -142,15 +141,13 @@ Remember to be logged into your Galaxy instance as an admin user in order to be 
 
 Galaxy default listening port is 8080. If this port is already in use by another application into the same server (as it may happen if Galaxy is installed on the same server than tomcat, whose default listening port is 8080 too), it is necessary to change the port used by the first application or by Galaxy itself.
 
-Changing Galaxy's default listening port requires to look for _galaxy.yml.sample_ file. It is located into <galaxy_root_folder>/config/galaxy.yml.sample . The recommended procedure is always to keep a copy of all _.sample_ files, so just duplicate _galaxy.yml.sample_ in another file named _galaxy.yml_ which will be modified. 
-Opening this last file, you will find something similar to
+Changing Galaxy's default listening port requires to edit _galaxy.yml_ file again. Opening it, you will find something similar to
 
 `http: 127.0.0.1:8080`
 
 into _uwsgi_ area. It is the correct place to introduce the port you are interested on.
 
 After saving the file with the modification, it is required to restart Galaxy in order to enable the changes.
-TODO: LOOK INTO GALAXY 18 VERSION SPECIFIC DETAILS
 
 #### Using server full resources
 
