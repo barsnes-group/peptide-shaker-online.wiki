@@ -39,7 +39,7 @@ You must notice that, [depending on your OS](https://tomcat.apache.org/tomcat-9.
 Once Apache Tomcat is properly running on the target server, it is time to deploy PeptideShaker Online on it.
 It can be done manually by copying PeptideShaker Online WAR file to Tomcat's _webapps_ folder. Depending on Tomcat configuration, it will automatically detect the war file and deploy it, or it may require to restart tomcat in order to deploy this file.
 
-This manual procedure is the most secure but it may be not practical. Tomcat provides an independent package called _tomcat-admin_ (or similar, depending on the OS and distribution) which, when installed, provides a graphical manager application (easily accessible via the relative url _/manager_) which greatly facilitates remote uploading of new applications to tomcat. In order to use and secure it you have to edit the _tomcat-users.xml_ file, adding to it one user with _manager-gui_ and _admin-gui_ roles properly associated and enabled.
+This manual procedure is the most secure but it may not be practical. Tomcat provides an independent package called _tomcat-admin_ (or similar, depending on the OS and distribution) which, when installed, provides a graphical manager application (easily accessible via the relative url _/manager_) which greatly facilitates remote uploading of new applications to tomcat. In order to use and secure it you have to edit the _tomcat-users.xml_ file, adding to it one user with _manager-gui_ and _admin-gui_ roles properly associated and enabled.
 
 Note that the graphical manager has a default limit of 50mb for uploading WAR files. As PeptideShaker Online WAR file is bigger than 50mb, it is necessary to increase this limit modifying the manager's web.xml file, located at
 
@@ -63,11 +63,11 @@ As it happens with Tomcat, depending on your OS (ie: [Microsoft Windows](https:/
 
 ## Galaxy instance
 
-As their developers claim in the main [Galaxy web portal](https://galaxyproject.org/admin/get-galaxy/):
+As its developers claim in the main [Galaxy web portal](https://galaxyproject.org/admin/get-galaxy/):
 
 > Galaxy is an open source, web-based platform for data intensive biomedical research.
 
-Galaxy's main contribution has been to establish a common framework in which different applications (called "Galaxy tools" in Galaxy context, they may be written in different programming languages, with different dependencies and requirements) can work together transparently to the user. 
+Galaxy's main contribution has been to establish a common framework in which different applications (called "Galaxy tools" in Galaxy context, which may be written in different programming languages, with different dependencies and requirements) can work together transparently to the user. 
 
 PeptideShaker Online use this ability coordinating different Galaxy tools in order to process complex user's data giving the results back to the frontend in order to be shown to the user in the best possible way independently of Galaxy's own interface.
 
@@ -97,6 +97,23 @@ So, if you already have such a Galaxy instance running, you can safely reuse it 
 
 Please note that if your OS is later than 2019 and you experience any error related to python packages when running run.sh, it may be caused by some missing python2 package on your system. It would be then recommendable to install python2 and pip2 and trying again. Python2 is deprecated but some components may still use it.
 
+#### Being a Galaxy admin user
+
+In order to comprehensively manage the installed Galaxy instance it is necessary to create an admin user. It is simple but requires some steps:
+
+1. Access to your instance login page and click on _Don't have an account? Register here_ link.
+2. Fill in all the information and click on _Create_. Keep specially in mind the email and password used for the registration.
+
+Now there is a new user available in the Galaxy instance, but it just has standard user privileges. In order to manage the instance it is necessary to register it as an admin user: 
+
+3. We have to do it into _galaxy.yml.sample_ file (it is located into <galaxy_root_folder>/config/galaxy.yml.sample), but the recommended procedure is always to keep a copy of all _.sample_ files, so just duplicate _galaxy.yml.sample_ in another file named _galaxy.yml_ which will be the modified one. 
+Opening this last file,  look for a key (probably commented, you will need to uncomment it) like:
+
+`admin_users: `
+
+and add there the email of your admin user.
+
+4. Save the changes and restart the Galaxy instance to make the changes available. To verify that your changes were successful, login with your user name/email and password: you have to see in the top menu an _Admin_ menu available.
 
 #### Installing the required Galaxy tools
 
@@ -114,6 +131,8 @@ All of them are publicly available in the [Galaxy Tool Shed](https://galaxyproje
 The procedure to install them, searching for their official Galaxy tool names (listed previously) in the main Galaxy Tool Shed, is fully described in the official Galaxy documentation here:
 
 [Get Galaxy Tools](https://galaxyproject.org/admin/tools/add-tool-from-toolshed-tutorial/)
+
+Remember to be logged into your Galaxy instance as an admin user in order to be able to access to this privileged operation.
 
 ----
 
@@ -133,7 +152,7 @@ into _uwsgi_ area. It is the correct place to introduce the port you are interes
 After saving the file with the modification, it is required to restart Galaxy in order to enable the changes.
 TODO: LOOK INTO GALAXY 18 VERSION SPECIFIC DETAILS
 
-#### Using full server resources
+#### Using server full resources
 
 By default, Galaxy tools use just one local core to be executed. PeptideShaker Online-related tools may take advantage of multiple CPUs (and many other features supported by Galaxy) but, in order to be used, it is required to do some extra configuration steps.
 
