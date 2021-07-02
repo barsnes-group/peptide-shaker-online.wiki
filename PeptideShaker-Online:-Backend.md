@@ -51,7 +51,7 @@ Restart Tomcat after saving the changes to make them available.
 
 ----
 
-## PeptideShaker Online DataBase
+## PeptideShaker Online Database
 
 
 PeptideShaker Online requires a [MySQL](https://www.mysql.com/) or [MariaDB](https://mariadb.org/) (its open source counterpart) database in order to run. Using last available versions of them both (MySQL 8 and MariaDB 10) is always recommendable, although MySQL 5.7 and MariaDB 5.5 have been successfully tested too.
