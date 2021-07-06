@@ -147,7 +147,7 @@ It can be done manually by copying PeptideShaker Online WAR file to Tomcat's _we
 
 This manual procedure is the most secure but it may not be practical. Tomcat provides an independent package called _tomcat-admin_ (or similar, depending on the OS and distribution) which, when installed, provides a graphical manager application (easily accessible via the relative url _/manager_) which greatly facilitates remote uploading of new applications to tomcat. In order to use and secure it you have to edit the _tomcat-users.xml_ file, adding to it one user with _manager-gui_ and _admin-gui_ roles properly associated and enabled.
 
-Note that the graphical manager has a default limit of 50mb for uploading WAR files. As PeptideShaker Online WAR file is bigger than 50mb, it is necessary to increase this limit modifying the manager's web.xml file, located at
+Note that the graphical manager has a default limit of 50mb for uploading WAR files. As PeptideShaker Online WAR file is bigger than 50mb, it is necessary to increase this limit by modifying the manager's web.xml file, located at
 
 `<tomcat-root-folder>/webapps/manager/WEB-INF/web.xml`
 
@@ -156,8 +156,8 @@ Restart Tomcat after saving the changes to make them available.
 
 
 ## Configuring PeptideShaker Online war file
-In order to configure PeptideShaker Online war file, you will need to have access to the configuration file **config.json**. you can use [WinRAR archiver](https://www.win-rar.com/start.html?&L=0) to access and update the file.  
-The configuration file can be located into VAADIN folder  
+In order to configure the PeptideShaker Online war file, you will need to have access to the configuration file **config.json**. you can use [WinRAR archiver](https://www.win-rar.com/start.html?&L=0) to access and update the file.  
+The configuration file can be located in VAADIN folder  
 `...peptideshaker-online/VAADIN/config.json`
 
 After locating the file you will need to update the next fields:
@@ -169,7 +169,7 @@ PeptideShaker Online application needs to know Galaxy's URL in order to connect 
 We recommend creating a public user using a general API key (see Galaxy user key) so users can anonymously access the public user's account. please note that the data used in this account will be public and shared between all users.
 
 ` "url": ""` 
-Database URL, the default MySQL database is "jdbc:mysql://localhost:3306/".
+Database URL, the default url for  MySQL database is "jdbc:mysql://localhost:3306/".
 
 ` "password": ""` 
 Database password.
