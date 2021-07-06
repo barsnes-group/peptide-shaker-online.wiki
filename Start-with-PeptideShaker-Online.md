@@ -1,3 +1,5 @@
+[![](https://github.com/barsnes-group/peptide-shaker-online/wiki/images/screen1.png)](https://github.com/barsnes-group/peptide-shaker-online/wiki/images/screen1.png) 
+
 ## Galaxy user key
 Before you start using PeptideShaker Online, You will need to get a Galaxy user API key. Although PeptideShaker Online allows you to execute tasks anonymously, your data would be shared and mixed with any other person using the application. So, apart from testing purposes, before running tasks it is highly recommendable to use a specific user in order to have your own data history and be able to manage it and execute tasks associated only to your user. 
 
