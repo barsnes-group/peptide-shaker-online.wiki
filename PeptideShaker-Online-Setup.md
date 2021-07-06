@@ -156,30 +156,30 @@ Restart Tomcat after saving the changes to make them available.
 
 
 ## Configuring PeptideShaker Online war file
+In order to configure PeptideShaker Online war file, you will need to have access to the configuration file **config.json**. you can use [WinRAR archiver](https://www.win-rar.com/start.html?&L=0) to access and update the file.  
+The configuration file can be located into VAADIN folder  
+`...peptideshaker-online/VAADIN/config.json`
+After locating the file you will need to update the next fields
 
------ TO BE UPDATED -------
-
-### Connecting PeptideShaker Online to Galaxy
-
-In order to use your Galaxy instance, PeptideShaker Online needs some basic information of it.
-
-1. Galaxy URL
-
+` "galaxyServerUrl": ""` 
 PeptideShaker Online application needs to know Galaxy's URL in order to connect to it.
-To fulfil this, it is necessary to access to PeptideShaker Online application folder into Tomcat server and look for the **web.xml** file into the WEB-INF folder. 
-The path greatly depends on each OS although the last part should be similar to:
 
-`.../apache-tomcat-9/webapps/web-peptide-shaker-1.0/WEB-INF/web.xml`
+` "testUserAPIKey": ""` 
+We recommend creating a public user using a general API key (see Galaxy user key) so users can anonymously access the public user's account. please note that the data used in this account will be public and shared between all users.
 
-Editing this file you have to look for the <context-param> element with <param-name> value **galaxyServerUrl** , and change the <param-value> value to your Galaxy URL.
-After saving this change, you have to restart Tomcat in order to enable it.
+` "url": ""` 
+Database URL, the default MySQL database is "jdbc:mysql://localhost:3306/"
 
-2. Galaxy user key
+` "password": ""` 
+Database password
 
-Although PeptideShaker Online allows you to execute tasks anonymously, your data would be shared and mixed with any other person using the application. So, apart from testing purposes, before running tasks it is highly recommendable to use a specific user in order to have your own data history and be able to manage it and execute tasks associated only to your user. 
+` "userName": ""` 
+Database username
 
-Once you have registered your user using the _register user form_ of your Galaxy GUI instance (please note that this user should not be the same as the user configured for managing the Galaxy instance, and in this case should not have admin permissions either), you will have to generate an API key for it. API keys allow to use your Galaxy user account programatically without sharing your private password to anyone. This can be easily done when logged with your user, accessing to your user preferences and clicking over "Manage API Key" - "Create a new Key".
+` "dbName": ""` 
+Database name
 
-Please keep this key in a safe place and now access with your browser to your PeptideShaker Online website.
-Once the initial PeptideShaker Online page is shown, you will see that the bottom-right button is "Galaxy Login". After clicking on it you have to introduce the previously generated Api Key in the pop-up window, and once you click on "Login" button you will be returned to the initial PeptideShaker Online page logged with your Galaxy user ready to use all its functionalities.
+` "maxusernumb": 5`
+The maximum number of concurrent users, the default is 5 but you can expand it based on the server capabilities. 
+
 
