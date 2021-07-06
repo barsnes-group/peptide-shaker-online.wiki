@@ -11,5 +11,5 @@ Once the initial PeptideShaker Online page is shown, you will see that the botto
 After users successfully log in with the private API key, users can upload their own FASTA files and spectrum files through the [Search tab](https://github.com/barsnes-group/peptide-shaker-online/wiki/images//screen2.png). 
 Currently, the supported Spectrum input is **mgf** or **mzML** files for identification and **Thermo raw** files for both identification and quantification.
 
-## Uploading and visualization of local processed data files 
+## Visualizing local processed data files 
 Users can upload and visualize their own processed data files using the  [Upload Your Own Project Files sub tab](https://raw.githubusercontent.com/wiki/barsnes-group/peptide-shaker-online/images/screen6.png) that is located under **Visualize Data tab**. Users need to upload **FASTA, Proteins, and  Peptides files**. Please use [Sample Files](https://raw.githubusercontent.com/wiki/barsnes-group/peptide-shaker-online/files/sample_files.zip) as a template for formats and the headers.  
