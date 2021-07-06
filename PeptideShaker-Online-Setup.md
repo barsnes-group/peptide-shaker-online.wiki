@@ -159,7 +159,8 @@ Restart Tomcat after saving the changes to make them available.
 In order to configure PeptideShaker Online war file, you will need to have access to the configuration file **config.json**. you can use [WinRAR archiver](https://www.win-rar.com/start.html?&L=0) to access and update the file.  
 The configuration file can be located into VAADIN folder  
 `...peptideshaker-online/VAADIN/config.json`
-After locating the file you will need to update the next fields
+
+After locating the file you will need to update the next fields:
 
 ` "galaxyServerUrl": ""` 
 PeptideShaker Online application needs to know Galaxy's URL in order to connect to it.
@@ -168,16 +169,16 @@ PeptideShaker Online application needs to know Galaxy's URL in order to connect 
 We recommend creating a public user using a general API key (see Galaxy user key) so users can anonymously access the public user's account. please note that the data used in this account will be public and shared between all users.
 
 ` "url": ""` 
-Database URL, the default MySQL database is "jdbc:mysql://localhost:3306/"
+Database URL, the default MySQL database is "jdbc:mysql://localhost:3306/".
 
 ` "password": ""` 
-Database password
+Database password.
 
 ` "userName": ""` 
-Database username
+Database username.
 
 ` "dbName": ""` 
-Database name
+Database name.
 
 ` "maxusernumb": 5`
 The maximum number of concurrent users, the default is 5 but you can expand it based on the server capabilities. 
