@@ -154,7 +154,9 @@ Note that the graphical manager has a default limit of 50mb for uploading WAR fi
 Editing this file, you must look for the _multipart-config_ element and change the value of its _max-file-size_ and _max-request-size_ subelements to a bigger size than PeptideShaker Online WAR file size. 
 Restart Tomcat after saving the changes to make them available.
 
+-----
 
+[![download war](https://github.com/barsnes-group/peptide-shaker-online/wiki/images/downloadwar.png)](https://github.com/barsnes-group/peptide-shaker-online/wiki/files/peptideshaker-online.war) 
 ## Configuring PeptideShaker Online war file
 In order to configure the PeptideShaker Online war file, you will need to have access to the configuration file **config.json**. you can use [WinRAR archiver](https://www.win-rar.com/start.html?&L=0) to access and update the file.  
 The configuration file can be located in VAADIN folder  
