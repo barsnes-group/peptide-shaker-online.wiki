@@ -166,7 +166,7 @@ After locating the file you will need to update the next fields:
 PeptideShaker Online application needs to know Galaxy's URL in order to connect to it.
 
 ` "testUserAPIKey": ""` 
-We recommend creating a public user using a general API key (see Galaxy user key) so users can anonymously access the public user's account. please note that the data used in this account will be public and shared between all users.
+We recommend creating a public user using a general API key [(see Galaxy user key)](https://github.com/barsnes-group/peptide-shaker-online/wiki/Start-with-PeptideShaker-Online) so users can anonymously access the public user's account. please note that the data used in this account will be public and shared between all users.
 
 ` "url": ""` 
 Database URL, the default url for  MySQL database is "jdbc:mysql://localhost:3306/".
