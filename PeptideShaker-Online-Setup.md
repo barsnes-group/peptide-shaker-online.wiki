@@ -131,7 +131,7 @@ The Apache foundation provides a guide with all different Tomcat versions and th
 
 However, [last available](https://tomcat.apache.org/download-90.cgi) Apache Tomcat (stable) versions are always recommended.
 
-Note that, [depending on your OS](https://tomcat.apache.org/tomcat-9.0-doc/setup.html) (i.e.: Microsoft Windows, or Linux/MacOs), you have to follow different steps and download different packages of Apache Tomcat, and many Linux distributions provide precompiled, fully supported Tomcat binaries ready to be installed: as far as they meet PeptideShaker Online requirements, they should be preferred over any other sources.
+Note that, [depending on your OS](https://tomcat.apache.org/tomcat-9.0-doc/setup.html) (i.e.: Microsoft Windows, or Linux/MacOs), it will be necessary to follow different steps and download different Apache Tomcat packages of; furthermore, many Linux distributions provide precompiled, fully supported Tomcat binaries ready to be installed: as far as they meet PeptideShaker Online requirements, they should be preferred over any other sources.
 
 Once Apache Tomcat is properly running on the target server, it is time to deploy PeptideShaker Online. It can be done manually by copying the PeptideShaker Online WAR file to Tomcat's _webapps_ folder. Depending on Tomcat configuration, it will automatically detect the war file and deploy it, or it may require restarting Tomcat.
 
@@ -141,7 +141,7 @@ Note that the graphical manager has a default limit of 50mb for uploading WAR fi
 
 `<tomcat-root-folder>/webapps/manager/WEB-INF/web.xml`
 
-Editing this file, you must look for the _multipart-config_ element and change the value of its _max-file-size_ and _max-request-size_ subelements to a bigger size than PeptideShaker Online WAR file size. Restart Tomcat after saving the changes to make them available.
+Editing this file and moving to its _multipart-config_ element, the value of its _max-file-size_ and _max-request-size_ subelements has to be changed to a bigger size than PeptideShaker Online WAR file size. Restarting Tomcat after saving the changes will be necessary to make them available.
 
 -----
 
