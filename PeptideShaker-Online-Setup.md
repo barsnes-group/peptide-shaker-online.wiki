@@ -149,12 +149,12 @@ Editing this file and moving to its _multipart-config_ element, the value of its
 
 ## Configuring PeptideShaker Online war file
 
-In order to configure the PeptideShaker Online war file, you will need access to the configuration file **config.json**. You can use [WinRAR archiver](https://www.win-rar.com/start.html?&L=0) to access and update the file.  
+In order to configure the PeptideShaker Online war file, access to the configuration file **config.json** will be needed. [WinRAR archiver](https://www.win-rar.com/start.html?&L=0) may be used to access and update the file.  
 
 The configuration file is located in VAADIN folder  
 `...peptideshaker-online/VAADIN/config.json`
 
-After locating the file you will have to update the next fields:
+After locating the file, these fields will have to be updated:
 
 ` "galaxyServerUrl": ""` 
 
@@ -166,7 +166,7 @@ We recommend creating a public user using a general API key [(see Galaxy user ke
 
 ` "url": ""` 
 
-Database URL, the default url for  MySQL database is "jdbc:mysql://localhost:3306/".
+Database URL; the default url for  MySQL database is "jdbc:mysql://localhost:3306/".
 
 ` "password": ""` 
 
@@ -182,4 +182,4 @@ Database name.
 
 ` "maxusernumb": 5`
 
-The maximum number of concurrent users, the default is five but you can expand it based on the server capabilities.
+The maximum number of concurrent users; the default is five but it can be increased depending on the server capabilities.
