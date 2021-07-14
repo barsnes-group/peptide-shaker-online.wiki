@@ -6,7 +6,7 @@ PeptideShaker Online is a user-friendly web-based application with an intuitive 
 
 [[/images/classoverview.png|Frontend design ]]
 
-The frontend design includes five main classes: (i) GalaxyFacade.class - interacting with the Galaxy server platform using the Galaxy API service; (ii) UserHandler.class - user data handling including updating user datasets files; (iii) WorkflowHandler.class - data search and analysis; (iv) SelectionManager.class - dataset/protein/peptide selections and filtering; and (v) UIManager.class - coordinating and updating the interactive visualizations.
+The frontend design includes five main classes: (i) GalaxyFacade.class - interacting with the Galaxy server platform using the Galaxy API service; (ii) UserHandler.class - user data handling including updating user datasets files; (iii) WorkflowHandler.class - data search and processing; (iv) SelectionManager.class - dataset/protein/peptide selections and filtering; and (v) UIManager.class - coordinating and updating the interactive visualizations.
 
 ## Implementation and libraries
 
