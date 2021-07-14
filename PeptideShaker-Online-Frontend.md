@@ -1,6 +1,6 @@
 ## Introduction 
 
-PeptideShaker Online is a user-friendly web-based application with an intuitive easy-to-use interface. This makes it possible for users to perform data analysis without the need for advanced programming skills or the use of command lines. The frontend supports a coordinated interactive visualization for mass spectrometry-based proteomics data, combined with dividing the data into three separate levels (Dataset Overview, Protein Overview, and Peptide-Spectrum Matches). 
+PeptideShaker Online is a user-friendly web-based application with an intuitive easy-to-use interface. This makes it possible for users to process their data without the need for advanced programming skills or the use of command lines. The frontend supports a coordinated interactive visualization for mass spectrometry-based proteomics data, combined with dividing the data into three separate levels (Dataset Overview, Protein Overview, and Peptide-Spectrum Matches). 
  
 ## Frontend design 
 
