@@ -187,15 +187,27 @@ The maximum number of concurrent users; the default is five but it can be increa
 In addition, you will need to update the versions of the tools
 
 ` "MOFF_TOOL_ID": "toolshed.g2.bx.psu.edu/repos/galaxyp/proteomics_moff/proteomics_moff/2.0.3.0"`
+
 ` "MOFF_TOOL_Version": "2.0.3.0"`
+
 ` "CONVERT_CHARACTERS_TOOL_ID": "Convert characters1"`
+
 ` "THERMO_RAW_CONVERTOR_TOOL_ID": "toolshed.g2.bx.psu.edu/repos/galaxyp/thermo_raw_file_converter/thermo_raw_file_converter/1.2.3+galaxy0"`
+
 ` "THERMO_RAW_CONVERTOR_TOOL_VERSION": "1.2.3+galaxy0"`
+
 ` "SEARCHGUI_TOOL_VERSION": "4.0.41+galaxy1"`
+
 ` "SEARCHGUI_TOOL_ID": "toolshed.g2.bx.psu.edu/repos/galaxyp/peptideshaker/search_gui/4.0.41+galaxy1"`
+
 ` "fasta_cli_TOOL_VERSION": "4.0.41+galaxy1"`
+
 ` "fasta_cli_TOOL_ID": "toolshed.g2.bx.psu.edu/repos/galaxyp/peptideshaker/fasta_cli/4.0.41+galaxy1"`
+
 ` "BUILD_LIST_TOOL_ID": "__BUILD_LIST__"`
+
 ` "BUILD_LIST_TOOL_VERSION": "1.0.0"`
+
 ` "PEPTIDESHAKER_TOOL_VERSION": "2.0.33+galaxy1"`
+
 ` "PEPTIDESHAKER_TOOL_ID": "toolshed.g2.bx.psu.edu/repos/galaxyp/peptideshaker/peptide_shaker/2.0.33+galaxy1"`
