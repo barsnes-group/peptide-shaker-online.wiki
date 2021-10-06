@@ -16,4 +16,4 @@ Users can also upload and visualize their own processed data files using the [Up
 
 ## Dataset visualization  
 After the users select the dataset,  the "Dataset tab" will be automatically displayed, the tab contest of filters and protein table.
-
+[[/images/Figure1.png|Dataset view]]
