@@ -13,3 +13,7 @@ Currently, the supported spectrum input formats are **mgf** and **mzML** for ide
 
 ## Visualizing locally processed data files 
 Users can also upload and visualize their own processed data files using the [Upload Your Own Project Files tab](https://raw.githubusercontent.com/wiki/barsnes-group/peptide-shaker-online/images/screen6.png) located under the **Visualize Data tab**. Users need to upload **FASTA, Proteins, and  Peptides files**. Please use [Sample Files](https://raw.githubusercontent.com/wiki/barsnes-group/peptide-shaker-online/files/sample_files.zip) as a template.  
+
+## Dataset visualization  
+After the users select the dataset,  the "Dataset tab" will be automatically displayed, the tab contest of filters and protein table.
+
