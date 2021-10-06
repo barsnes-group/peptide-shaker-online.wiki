@@ -41,7 +41,7 @@ The "Protein Visualization" tab includes the following:
 
 Here the user selects a peptide from the protein-peptide network or protein coverage table in order to see the peptide and spectrum details at the Peptide-Spectrum Matches level. Upon selecting the interesting peptide, the "Peptide-to-Spectrum Matches" tab will be activated and the user can navigate to it.
 
-[[/images/Figure3.png|Peptide-to-Spectrum Matches]
+[[/images/Figure3.png|Peptide-to-Spectrum Matches]]
 
  The "Peptide-to-Spectrum Matches" tab consists of the following:
 * A. Interactive spectrum viewer where the user can zoom in or out and use all the features including _denovo _sequencing
