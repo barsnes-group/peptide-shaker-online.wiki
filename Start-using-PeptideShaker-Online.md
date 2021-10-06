@@ -44,5 +44,5 @@ Here the user selects a peptide from the protein-peptide network or protein cove
 [[/images/Figure3.png|Peptide-to-Spectrum Matches]]
 
  The "Peptide-to-Spectrum Matches" tab consists of the following:
-* A. Interactive spectrum viewer where the user can zoom in or out and use all the features including _denovo _ sequencing
+* A. Interactive spectrum viewer where the user can zoom in or out and use all the features including _denovo_ sequencing
 * B. Peptide-to-spectrum matches table.
