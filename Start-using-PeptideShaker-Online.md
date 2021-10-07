@@ -9,7 +9,7 @@ Please keep this key in a safe place and then open the PeptideShaker Online webs
 
 ## Uploading input files
 When a user has successfully logged in with their private API key, they can upload their own FASTA files and spectrum files through the [Search tab](https://github.com/barsnes-group/peptide-shaker-online/wiki/images//screen2.png). 
-Currently, the supported spectrum input formats are **mgf** and **mzML** for identification and **Thermo raw** files for both identification and quantification.
+Currently, the supported spectrum input formats are **mgf** and **mzML** for identification and **Thermo raw** files for both identification and quantification. Please note in order to support the 'chromosome mapping' filter feature, the FASTA files need to be a UniProt-based FASTA file. 
 
 ## Visualizing locally processed data files 
 Users can also upload and visualize their own processed data files using the [Upload Your Own Project Files tab](https://raw.githubusercontent.com/wiki/barsnes-group/peptide-shaker-online/images/screen6.png) located under the **Visualize Data tab**. Users have to upload **FASTA, Proteins, and  Peptides files**. Please use [Sample Files](https://raw.githubusercontent.com/wiki/barsnes-group/peptide-shaker-online/files/sample_files.zip) as templates.  
